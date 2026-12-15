@@ -1,0 +1,2056 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "平塚市議会の令和8年は、3月・6月・9月・12月の定例会4回と5月臨時会1回の計5会期です。12月定例会（11月30日〜12月23日予定）は開催中で、令和9年3月定例会は開催予定としてのみ触れています。\n3月は一般会計当初予算1,065億8,000万円（前年度比+0.6%、3年連続過去最大）が全会一致で可決され、子ども・子育て支援金の新設を含む国保税条例改正では反対会派がありました。6月は中央図書館改修契約や農業委員同意、新中央公民館建設を求める請願の不採択と教育請願の採択・意見書可決、9月は令和7年度決算3件の認定（一般・特別会計は反対会派あり）と保育・通園基準条例の全部改正5件をめぐる討論、12月は給与条例等の先議可決に続き、市立幼稚園廃止関係条例などが最終日の採決を待っています。\n上程は議案・認定・会議案・報告・請願など計145件で、議案の否決と決算の不認定は終了会期で確認できず、請願は不採択4件・趣旨採択1件・採択1件です。質問は会派代表制の総括質問が基本で、3月の代表質問4人を含め定例会4回で延べ56人です。議員ごとの賛否の完全な公式公表は確認できなかったため賛否表は作らず、ひらつか議会だよりの会派別表記で確認できた反対会派・個人名と、討論・結果から意見の分かれを追える形にしています。公式にない賛否や問答は推測で書いていません。",
+  "sessions": [
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年3月定例会",
+      "type": "定例会",
+      "startDate": "2026-02-16",
+      "endDate": "2026-03-17",
+      "status": "held",
+      "overview": "令和8年度当初予算（一般会計1,065億8,000万円・+0.6%・全会一致）、令和7年度補正、国保税条例改正。議案25・会議案1・報告1。",
+      "notes": "追加議案第25号。請願なし（公式議決状況に記載なし）。 質問は代表質問・総括質問あわせて15人。教育委員会所管分のみ公式概要で確認した要旨。他分野の答弁は議会だより・会議録に掲載があるが縦書きPDF抽出が崩れるため個別未収録。 過去会期の発言通告一覧は公式ページで現会期分に置き換わっており、議会だよりPDFの抽出限界のため質問項目は確認できた範囲の掲載です（項目未確認の議員も含みます）。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "議案第1号",
+          "title": "令和7年度平塚市一般会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "補正額40億5,814万8千円増、累計1,140億7,438万8千円。物価高対応生活支援給付金13億4,932万9千円、子ども・子育て基金積立10億628万4千円、小中学校施設管理・大規模改修等を含む。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "議案第2号",
+          "title": "令和7年度平塚市競輪事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "9億7,088万9千円増、累計513億3,520万4千円。競輪事業収入増に伴う事業費増。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "議案第3号",
+          "title": "令和7年度平塚市国民健康保険事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "5,235万9千円増、累計248億740万6千円。基金積立等。",
+          "discussion": "国保・後期高齢・競輪関連で反対討論あり。子ども・子育て支援金負担が論点（会議録要旨の二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "議案第4号",
+          "title": "令和7年度平塚市水産物地方卸売市場事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "313万円減、累計2,793万3千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第5号",
+          "title": "令和7年度平塚市介護保険事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "7億8,677万8千円増、累計258億320万1千円。保険給付費・基金積立等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第6号",
+          "title": "令和7年度平塚市後期高齢者医療事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "3億3,709万5千円増、累計56億3,315万5千円。広域連合納付金増等。",
+          "discussion": "国保・後期高齢・競輪関連で反対討論あり。子ども・子育て支援金負担が論点（会議録要旨の二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第7号",
+          "title": "令和7年度平塚市病院事業会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "収益的支出1億738万7千円増、累計213億1,338万7千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第8号",
+          "title": "令和7年度平塚市下水道事業会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "資本的支出4億8,798万6千円減、累計133億5,398万4千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第9号",
+          "title": "専決処分の承認について〔令和7年度平塚市一般会計補正予算〕",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "衆議院解散総選挙の執行準備のため1月19日表明後に専決した一般会計補正（第6号）の承認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第10号",
+          "title": "平塚市一般職員の勤務時間及び休暇等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "国家公務員に準じ病気休暇規定を整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第11号",
+          "title": "平塚市手数料条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "マンション建替え等円滑化法改正に伴い別表整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第12号",
+          "title": "平塚市営住宅条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "入居者・同居者以外への市営住宅駐車場使用規定を整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第13号",
+          "title": "平塚市農業集落排水処理施設条例及び平塚市下水道条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "災害等非常時に他自治体長等の指定を受けた者も排水設備工事を行えるよう追加。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第14号",
+          "title": "平塚市地方卸売市場業務条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "卸売市場法改正に伴い指定飲食料品等の公表等規定を整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第15号",
+          "title": "平塚市病院事業の設置等に関する条例及び平塚市下水道事業の設置等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "地方公営企業法改正に伴う規定整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第16号",
+          "title": "平塚市火災予防条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "省令改正に伴いサウナ設備に関する規定等を整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第17号",
+          "title": "令和8年度平塚市一般会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "一般会計当初予算1,065億8,000万円、前年度比6億円・0.6%増、3年連続過去最大。「あったか予算2026／みんなを照らすあったか予算」。市税は当初予算で初めて500億円超。土沢認定こども園・神田保育所建替え、乳児等通園支援開始、妊産婦健診公費負担増・産後ケア延長等。物価高騰対策7億3,077万7千円（二次資料）。全会一致。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第18号",
+          "title": "令和8年度平塚市競輪事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "434億5,800万円。日本選手権競輪開催予定等により特別会計全体が増加。",
+          "discussion": "国保・後期高齢・競輪関連で反対討論あり。子ども・子育て支援金負担が論点（会議録要旨の二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第19号",
+          "title": "令和8年度平塚市国民健康保険事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：しらさぎ・無所属クラブ、日本共産党平塚市議会議員団、佐藤由美子",
+          "summary": "248億6,800万円。",
+          "discussion": "国保・後期高齢・競輪関連で反対討論あり。子ども・子育て支援金負担が論点（会議録要旨の二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第20号",
+          "title": "令和8年度平塚市水産物地方卸売市場事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "2,720万円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第21号",
+          "title": "令和8年度平塚市介護保険事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "247億2,400万円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第22号",
+          "title": "令和8年度平塚市後期高齢者医療事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団、佐藤由美子",
+          "summary": "59億5,800万円。",
+          "discussion": "国保・後期高齢・競輪関連で反対討論あり。子ども・子育て支援金負担が論点（会議録要旨の二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第23号",
+          "title": "令和8年度平塚市病院事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "212億200万円、前年度比0.0%減（公式市勢資料）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "議案第24号",
+          "title": "令和8年度平塚市下水道事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "150億5,500万円、前年度比8.9%増。下水道管路長寿命化等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "議案第25号",
+          "title": "平塚市国民健康保険税条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：しらさぎ・無所属クラブ、日本共産党平塚市議会議員団、佐藤由美子",
+          "summary": "令和8年度分から国保税率等改定し子ども・子育て支援納付金分を新設。医療分所得割7.29%→7.79%等（率・均等割・平等割の詳細は二次転記で確認、公式追加提出資料で件名確認）。",
+          "discussion": "国保・後期高齢・競輪関連で反対討論あり。子ども・子育て支援金負担が論点（会議録要旨の二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "会議案第1号",
+          "title": "平塚市議会委員会条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "議員提出。議会委員会制度に関する条例改正。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "報告第1号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "公園樹木管理等に係る損害賠償の専決処分報告（地方自治法180条）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "数田俊樹",
+          "faction": "清風クラブ",
+          "kind": "代表質問",
+          "topic": "市長に問う（4期目の最終年度・施政方針／平塚市総合計画～ひらつかVISION～重点戦略・分野別施策）／公共施設について（文化公園会館・中央図書館・美術館・博物館・勤労会館／中央公民館の解体・中央公民館ホール機能・地区公民館の閉館時間）／教育長に問う（小学校給食無償化と中学校給食費の補助について）／平塚漁港左岸導流堤機能保全工事について（議会だより『このほかの質問』断片で確認）／平塚駅周辺地区の整備（同上）",
+          "answerSummary": "体育館空調はリース方式で中学校は令和9年4月、小学校は令和10年4月供用開始を目指す。小学校給食費は交付金活用で保護者負担をなくし中学校は約5分の1補助。中学校無償化は年間約4億円の安定財源が課題で国の動向を注視。中央図書館は令和8年6月末休館、令和10年3月供用開始を目指す（教育委員会概要）。"
+        },
+        {
+          "member": "石田美雪",
+          "faction": "公明ひらつか",
+          "kind": "代表質問",
+          "topic": "教育長に問う（業務量管理・健康確保措置実施計画／平塚市私立幼稚園等特別支援教育の促進／中学校校内教育支援センター『あったか支援員』／『ネット出席』の活用／コミュニティ・スクール／地域学校協働活動）／産前・産後ケア、父親の育児支援（議会だより断片で確認）",
+          "answerSummary": "私立幼稚園等特別支援教育の補助は要支援児1人当たり年額最大88万円に増額。あったか支援員は福祉と連携し不登校・ヤングケアラー課題に対応（教育委員会概要）。"
+        },
+        {
+          "member": "久保田聡",
+          "faction": "湘南フォーラム絆",
+          "kind": "代表質問",
+          "topic": "市政運営・令和8年度財政と平塚市総合計画～ひらつかVISION～重点戦略（議会だより断片で確認）／平塚駅周辺地区将来構想・都市再生整備計画（同上）／地域経済の活性化・企業立地（同上）／公共施設の最適化（同上）／教育長に問う（小学校及び中学校適正規模等基本方針／小・中学校体育館と小学校特別教室への空調機設置／教職員の働き方改革／部活動の地域展開）",
+          "answerSummary": "適正規模等基本方針は児童・生徒最優先の視点等3視点で整理。体育館空調は中学校平均7台・小学校平均6台、1校平均約6,600万円でリース方式のため交付金対象外。部活動地域展開は受け皿・指導者確保等が課題（教育委員会概要）。"
+        },
+        {
+          "member": "江口ともこ",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "代表質問",
+          "topic": "ごみ減量・家庭系可燃ごみの有料化と戸別収集（議会だより断片で確認）／ひらつかシーテラス／海岸整備の成果検証（同上）"
+        },
+        {
+          "member": "諸伏清児",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "打破する、小1の壁／文化と歩むまち、ひらつか（伝統芸能について）",
+          "answerSummary": "小1の壁は社会全体の課題と認識しファミリーサポート等で対応。伝統芸能は後継者不足等が課題で公演の場提供・補助等を実施（教育委員会概要）。"
+        },
+        {
+          "member": "須藤量久",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "平塚の魅力発信（湘南ベルマーレ）",
+          "answerSummary": "湘南ベルマーレと連携し小学校巡回授業・親子サッカー教室等を実施し継続する（教育委員会概要）。"
+        },
+        {
+          "member": "黒部栄三",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "GIGAスクール構想スタートから6年／学校体育施設開放利用の改善について",
+          "answerSummary": "タブレットを毎日活用する教職員は76.2％（令和7年度）。学校体育施設開放の電子予約・電子錠は他自治体事例等を調査研究（教育委員会概要）。"
+        },
+        {
+          "member": "五十嵐豊",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "若い世代の描くライフデザイン支援について",
+          "answerSummary": "中学校でキャリア教育『生き方を学ぶ講演会』等を実施（教育委員会概要）。"
+        },
+        {
+          "member": "秋澤雅久",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "学校教育における情報リテラシーについて",
+          "answerSummary": "SNSの偽・誤情報等のリスクを踏まえ啓発し、学校では教科横断的に情報活用能力を育成。生成AIは利用ルールに基づき活用（教育委員会概要）。"
+        },
+        {
+          "member": "府川正明",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "（質問項目は公式資料で確認できなかったため未掲載）"
+        },
+        {
+          "member": "山原栄一",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "（質問項目は公式資料で確認できなかったため未掲載）"
+        },
+        {
+          "member": "はた文昭",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "総括質問",
+          "topic": "令和8年度当初予算の新規・拡充等の主な施策から（保育・教育環境の向上）",
+          "answerSummary": "小中学校体育館エアコンは中学校令和9年4月・小学校令和10年4月、小学校特別教室等は令和9年10月供用開始予定（教育委員会概要）。"
+        },
+        {
+          "member": "髙山和義",
+          "faction": "日本共産党平塚市議会議員団",
+          "kind": "総括質問",
+          "topic": "市長に問う（令和8年度施政方針から・4つの重点戦略について）／『ホール機能のあり方庁内検討委員会検討結果報告書』から",
+          "answerSummary": "中学校給食無償化は年間約4億円の財源が課題で国の動向を注視。ホール機能はラスカ平塚等の代替利用を調整し中央公民館の在り方を検討（教育委員会概要）。"
+        },
+        {
+          "member": "小泉春雄",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "平塚市立学校教職員の業務量管理・健康確保措置実施計画から",
+          "answerSummary": "月45時間超の時間外在校等時間割合等を示し、目標は県指針準拠等と答弁（教育委員会概要）。"
+        },
+        {
+          "member": "佐藤由美子",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "校内教育支援センター支援員『あったか支援員』について／公共施設の休館、改修工事について（中央公民館・中央図書館・美術館）",
+          "answerSummary": "あったか支援員は居場所提供・学習支援・相談と福祉連携を担う。中央公民館休館中は代替施設を案内し機能の在り方を検討（教育委員会概要）。"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+      ]
+    },
+    {
+      "id": "2026-05-extra1",
+      "name": "令和8年5月臨時会",
+      "type": "臨時会",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-15",
+      "status": "held",
+      "overview": "専決承認6件、固定資産評価員同意、生活保護追加給付補正。議案8・報告1。",
+      "notes": "委員会構成改選期の臨時会とみられるが、本調査では議案のみ。 総括質問は確認できていません。",
+      "bills": [
+        {
+          "id": "2026-05-extra1-1",
+          "number": "議案第26号",
+          "title": "専決処分の承認について〔平塚市市税条例及びアメリカ合衆国軍隊の構成員等が所有する軽自動車等に対する軽自動車税の種別割の賦課徴収の特例に関する条例の一部を改正する条例〕",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "地方税法等改正に伴い軽自動車税環境性能割廃止、種別割・グリーン化特例、固定資産税特例等を整備した専決の承認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-2",
+          "number": "議案第27号",
+          "title": "専決処分の承認について〔平塚市国民健康保険税条例の一部を改正する条例の一部を改正する条例〕",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "地方税法施行令改正に伴い子ども・子育て支援納付金上限・国保税減額規定等を整備した専決の承認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-3",
+          "number": "議案第28号",
+          "title": "専決処分の承認について〔令和7年度平塚市一般会計補正予算〕",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "年度末専決（第8号）。7億1,408万8千円増、累計1,147億8,847万6千円。財政調整基金等積立。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-4",
+          "number": "議案第29号",
+          "title": "専決処分の承認について〔令和7年度平塚市競輪事業特別会計補正予算〕",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "年度末専決（第4号）。12億2,480万1千円増、累計525億6,000万5千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-5",
+          "number": "議案第30号",
+          "title": "専決処分の承認について〔令和7年度平塚市国民健康保険事業特別会計補正予算〕",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "年度末専決（第4号）。繰越明許費5,423万円設定。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-6",
+          "number": "議案第31号",
+          "title": "専決処分の承認について〔令和7年度平塚市介護保険事業特別会計補正予算〕",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "年度末専決（第6号）。繰越明許費設定。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-7",
+          "number": "議案第32号",
+          "title": "固定資産評価員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "4月1日人事異動に伴い長谷川孝総務部長を選任。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-8",
+          "number": "議案第33号",
+          "title": "令和8年度平塚市一般会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "第1号補正。最高裁判決に伴う生活保護費追加給付4,999万5千円（国庫支出金）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-05-extra1-9",
+          "number": "報告第2号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "庁用自動車交通事故に係る損害賠償の専決処分報告。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年6月定例会",
+      "type": "定例会",
+      "startDate": "2026-06-05",
+      "endDate": "2026-06-30",
+      "status": "held",
+      "overview": "中央図書館改修契約22億円、一般会計補正5億561万2千円、農業委員14件同意、教育意見書、請願2件（新中央公民館不採択・教育請願採択）。議案24（34-57）・会議案1・報告6・請願2。",
+      "notes": "追加議案第42号印鑑条例。 質問は代表質問・総括質問あわせて14人。教育委員会所管分のみ公式概要で確認した要旨。他分野の答弁は議会だより・会議録に掲載があるが縦書きPDF抽出が崩れるため個別未収録。 過去会期の発言通告一覧は公式ページで現会期分に置き換わっており、議会だよりPDFの抽出限界のため質問項目は確認できた範囲の掲載です（項目未確認の議員も含みます）。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "議案第34号",
+          "title": "平塚市行政手続条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "不利益処分名宛人の所在不明時の聴聞通知等を見直し。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "議案第35号",
+          "title": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "市民税寄附金控除対象NPOの指定取消・期間更新・事務所所在地変更に伴う別表整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "議案第36号",
+          "title": "工事請負契約の締結について〔平塚市中央図書館改修工事〕",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "契約金額22億円、匠建設・相和技術研究所共同企業体。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "議案第37号",
+          "title": "訴えの提起について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "市営住宅不法占拠者への明渡し・家賃相当損害金請求。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "議案第38号",
+          "title": "訴えの提起について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "学校給食費支払督促への督促異議により訴え提起とみなされた件。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第39号",
+          "title": "和解契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "令和3年度発注・平塚漁港左岸導流堤機能保全工事の和解契約。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "議案第40号",
+          "title": "令和8年度平塚市一般会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "5億561万2千円増、累計1,071億3,560万7千円。生活保護扶助3億9,201万円、国際交流（リトアニア小百科関連）6,000万円、小型移動図書館車531万6千円等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "議案第41号",
+          "title": "令和8年度平塚市介護保険事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "370万6千円増、累計247億2,770万6千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "議案第42号",
+          "title": "平塚市印鑑条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "追加提出。多機能端末機での印鑑登録証明書交付申請に特定在留カード等を追加。",
+          "discussion": "マイナンバー機能付き在留カード利用拡大への反対。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "議案第43号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "議案第44号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "議案第45号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "議案第46号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "議案第47号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "議案第48号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-16",
+          "number": "議案第49号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-17",
+          "number": "議案第50号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-18",
+          "number": "議案第51号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-19",
+          "number": "議案第52号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-20",
+          "number": "議案第53号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-21",
+          "number": "議案第54号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-22",
+          "number": "議案第55号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-23",
+          "number": "議案第56号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "現委員14名の任期が令和8年7月30日満了に伴う任命同意（全14件）。個別氏名は公式一覧では未確認（第45号は大塚光徳氏との二次転記あり）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-24",
+          "number": "議案第57号",
+          "title": "人権擁護委員の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "人権擁護委員候補者の推薦同意。氏名は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-25",
+          "number": "会議案第2号",
+          "title": "子どもたちに豊かな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める意見書",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：小泉春雄",
+          "summary": "議員提出意見書。教職員定数改善・教育予算増額・義務教育費国庫負担堅持拡充を国等に求める。請願第2号採択と連動。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-26",
+          "number": "報告第3号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "庁用自動車交通事故損害賠償の専決報告。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-27",
+          "number": "報告第4号",
+          "title": "継続費の逓次繰越しの報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "なぎさふれあいセンター改修、土沢認定こども園、大神資材置場、総合公園受変電、松原・金田公民館等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-28",
+          "number": "報告第5号",
+          "title": "繰越明許費の繰越しの報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "令和7年度繰越明許事業の繰越額報告（一般・競輪・国保・介護）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-29",
+          "number": "報告第6号",
+          "title": "公営企業会計予算繰越しの報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "下水道管渠・地震対策・長寿命化・ポンプ場事業。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-30",
+          "number": "報告第7号",
+          "title": "公益財団法人平塚市まちづくり財団の経営状況について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "令和7年度事業報告・決算、令和8年度事業計画・予算。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-31",
+          "number": "報告第8号",
+          "title": "公益財団法人平塚市生きがい事業団の経営状況について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "令和7年度事業報告・決算、令和8年度事業計画・予算。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-32",
+          "number": "請願第1号",
+          "title": "新中央公民館建設を求める請願",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "不採択。賛否内訳は公式一覧では未確認（議会だより表の数値化は未実施）。",
+          "summary": "中央公民館の存続を求める会代表が早期の新中央公民館建設を求めた。耐震問題で令和8年9月30日まで利用・10月休館方針、登録団体375・年間利用10万人以上・署名3,089筆との陳述（二次転記）。",
+          "discussion": "採択を求める討論（はた文昭・髙山和義・佐藤由美子等、二次転記）。休館後の方向性未提示への不安が論点。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-06-regular2-33",
+          "number": "請願第2号",
+          "title": "子どもたちに豊かな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める請願",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "採択。賛否内訳は公式一覧では未確認。",
+          "summary": "教職員定数改善・教育予算増額・義務教育費国庫負担堅持拡充を求め、会議案第2号意見書可決につながった。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "片倉章博",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "『夢ある未来』平塚を創る（市長に問う／平塚駅周辺地区将来構想みんなのリビングロードマップ／平塚信用金庫との包括連携協定／公共施設＝文化公園会館・中央図書館・地区公民館）／諸課題（本市の滞納対策等について＝学校給食費未払い訴訟）",
+          "answerSummary": "中央図書館分館はラスカ平塚6階約330㎡で閲覧・貸出等を予定。給食費滞納は公平性の観点から支払督促を申し立て、給食提供は継続し氏名は公表しない（教育委員会概要）。"
+        },
+        {
+          "member": "坂間正昭",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "まちづくり・地域づくりについて（新たな戦略的なまちづくり／都市マスタープラン改定・神奈川大学跡地をめぐる土屋地区・交通軸）／学校と地域の安全連携について（学校体育施設開放・部活動の安全対策・セーフティプロモーションスクール）",
+          "answerSummary": "体育館エアコンは中学校令和9年4月・小学校令和10年4月供用開始予定。部活動遠征バス等は安全確保を要請し方針の研究協議を進める（教育委員会概要）。"
+        },
+        {
+          "member": "野崎審也",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "諸課題（学校環境衛生の維持・向上に向けた学校薬剤師の取組について）",
+          "answerSummary": "学校薬剤師の検査機器は平塚中郡薬剤師会が必要に応じ整備し、市は交付金を交付。連携して環境衛生維持に努める（教育委員会概要）。"
+        },
+        {
+          "member": "臼井照人",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "食材の公共調達等における市内経済循環について（小中学校における事例）",
+          "answerSummary": "学校給食センターの市内業者は14社・支出約2億7千万円（33.2％）等と答弁（教育委員会概要）。"
+        },
+        {
+          "member": "出村光",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "諸課題（小・中学校体育館へのエアコン設置進捗状況／小・中学校トイレの洋式化・温水洗浄便座・みんなのトイレ／中学校部活動指導員の配置）",
+          "answerSummary": "中学校3校は令和8年6月1日供用開始、他は中学校令和9年4月・小学校令和10年4月を目指す。トイレ洋式化率79.2％（令和7年度末）（教育委員会概要）。"
+        },
+        {
+          "member": "久保田聡",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "教育環境について（平塚市立金目小学校・中学校五領ヶ台分校のあり方／学校給食センターにおける栄養士の業務）",
+          "answerSummary": "五領ヶ台分校は少人数指導と医療連携で支援。栄養士業務は多様化・増大しており国・県に配置基準見直し等を要望（教育委員会概要）。"
+        },
+        {
+          "member": "岡崎通子",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "『誰もがいつまでも健康でスポーツに親しめるひらつか』を目指して～多様なスポーツに親しめる環境づくり～",
+          "answerSummary": "成人の週1回以上スポーツ実施率は69.5％。アーバンスポーツ等を含め関係団体と連携し環境づくりを進める（教育委員会概要）。"
+        },
+        {
+          "member": "上野仁志",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "（質問項目は公式資料で確認できなかったため未掲載）"
+        },
+        {
+          "member": "石田美雪",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "子どもファーストで魅力ある学校づくり（子どもの『やってみたい』を育てる教育実践／熱中症から子どもを守る学校環境の整備拡充）",
+          "answerSummary": "暑さ指数自動計測システムは他自治体運用等を踏まえ研究。冷水機は費用・供給量の課題があり安全指導を徹底（教育委員会概要）。"
+        },
+        {
+          "member": "渡部りょう",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "総括質問",
+          "topic": "小学校の教科担任制について",
+          "answerSummary": "推進協力校で5・6年生理科・算数等を実施し、児童・教員アンケート等で効果が確認されている（教育委員会概要）。"
+        },
+        {
+          "member": "元島しん",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "総括質問",
+          "topic": "子どもの多い家庭への優遇制度充実を目指す（教材費の無償化）",
+          "answerSummary": "教材費は基本的に家庭負担で、国の動向や他自治体事例の情報収集に努める（教育委員会概要）。"
+        },
+        {
+          "member": "松本敏子",
+          "faction": "日本共産党平塚市議会議員団",
+          "kind": "総括質問",
+          "topic": "平塚市立小学校及び中学校適正規模等基本方針から／中央公民館の今後／諸課題（通学路への要望に対する対応について）",
+          "answerSummary": "望ましい学級数は国範囲を目安に参考掲載。中央公民館機能は令和9年度にかけて検討。通学路危険箇所202か所中28か所で対策決定・23か所対策済み（教育委員会概要）。"
+        },
+        {
+          "member": "佐藤由美子",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "公共施設の今後のあり方について（中央公民館・博物館）",
+          "answerSummary": "中央公民館機能は令和9年度にかけて検討。博物館耐震補強が遅れたのは学校・地区公民館優先のため等と答弁（教育委員会概要）。"
+        },
+        {
+          "member": "小泉春雄",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "市長に問う（2027年国際園芸博覧会について）／検証 水難事故から1年／諸課題（危険な交通標識）／祝 平塚市博物館開館50周年",
+          "answerSummary": "国際園芸博覧会は県の校外学習支援事業を学校に案内。水難事故は基本調査報告書で整理でき第三者検証は必要ないと判断。博物館大規模改修時期・内容は劣化度調査を踏まえ検討（教育委員会概要）。"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年9月定例会",
+      "type": "定例会",
+      "startDate": "2026-08-25",
+      "endDate": "2026-09-29",
+      "status": "held",
+      "overview": "令和7年度決算認定3件、保育・通園基準条例全部改正5件、消防指令システム15億7,850万円、名誉市民。議案34（58-91）・認定3・報告4・請願4件（4号は-1/-2）。",
+      "notes": "決算不認定なし。請願不採択3・趣旨採択1。 質問は代表質問・総括質問あわせて13人。教育委員会所管分のみ公式概要で確認した要旨。他分野の答弁は議会だより・会議録に掲載があるが縦書きPDF抽出が崩れるため個別未収録。 過去会期の発言通告一覧は公式ページで現会期分に置き換わっており、議会だよりPDFの抽出限界のため質問項目は確認できた範囲の掲載です（項目未確認の議員も含みます）。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "認第1号",
+          "title": "決算の認定について〔令和7年度平塚市一般会計・特別会計決算〕",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成多数で認定。反対：しらさぎ・無所属クラブ、日本共産党平塚市議会議員団、佐藤由美子。欠席1との二次転記あり。",
+          "summary": "令和7年度一般会計・特別会計決算を監査委員意見付きで認定。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "認第2号",
+          "title": "決算の認定について〔令和7年度平塚市病院事業決算〕",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "令和7年度病院事業決算認定。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "認第3号",
+          "title": "決算の認定について〔令和7年度平塚市下水道事業決算〕",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "令和7年度下水道事業決算認定。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第58号",
+          "title": "令和8年度平塚市一般会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "物価高騰影響を受ける事業者支援。7,942万3千円増、累計1,072億1,503万円。民間保育所・担い手・中小企業・幼稚園運営補助。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第59号",
+          "title": "平塚市放課後児童健全育成事業の設備及び運営に関する基準を定める条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "全部改正。基準を内閣府令のとおりと規定。",
+          "discussion": "保育・通園基準を省令準拠とし今後議会審議を経ず自動適用される点への懸念と、施行日対応の必要性が討論論点（二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第60号",
+          "title": "平塚市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "全部改正。運営基準を内閣府令のとおりとし必要事項を規定。",
+          "discussion": "保育・通園基準を省令準拠とし今後議会審議を経ず自動適用される点への懸念と、施行日対応の必要性が討論論点（二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第61号",
+          "title": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "全部改正。内閣府令基準準拠＋本市の家庭的保育設備基準を規定。",
+          "discussion": "保育・通園基準を省令準拠とし今後議会審議を経ず自動適用される点への懸念と、施行日対応の必要性が討論論点（二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第62号",
+          "title": "平塚市特定乳児等通園支援事業の運営に関する基準等を定める条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "全部改正。こども誰でも通園制度の運営基準を内閣府令準拠。",
+          "discussion": "保育・通園基準を省令準拠とし今後議会審議を経ず自動適用される点への懸念と、施行日対応の必要性が討論論点（二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第63号",
+          "title": "平塚市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：日本共産党平塚市議会議員団",
+          "summary": "全部改正。設備・運営基準を内閣府令準拠。",
+          "discussion": "保育・通園基準を省令準拠とし今後議会審議を経ず自動適用される点への懸念と、施行日対応の必要性が討論論点（二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "議案第64号",
+          "title": "平塚市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "外国人生活保護関係情報見直し、基幹業務システム標準化に伴う住登外者宛名番号管理事務・情報追加。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "議案第65号",
+          "title": "平塚市附属機関設置条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "小中学校適正規模等基本方針検討委員会の名称・事務変更。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "議案第66号",
+          "title": "平塚市認可地縁団体印鑑条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "地方自治法施行規則改正に伴う整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "議案第67号",
+          "title": "平塚市一般職員の特殊勤務手当に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "国家公務員に準じ災害応急作業等手当上限見直し。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "議案第68号",
+          "title": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "NPO主たる事務所所在地変更に伴う別表整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "議案第69号",
+          "title": "平塚市保育所設置条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "夕陽ケ丘保育園移設に伴う別表整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "議案第70号",
+          "title": "平塚市廃棄物の減量化、資源化及び適正処理等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "廃棄物処理法改正に伴う整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "議案第71号",
+          "title": "平塚市景観条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "景観法改正に伴う整備等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "議案第72号",
+          "title": "工事請負契約の締結について〔平塚総合体育館第2体育室空調設備設置工事〕",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "契約金額1億8,735万2千円、扶桑工業株式会社。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "議案第73号",
+          "title": "工事請負変更契約の締結について〔松原公民館大規模改修工事（建築）〕",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "賃金・物価変動により2億6,290万円→2億6,424万円、西山建設株式会社。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "議案第74号",
+          "title": "工事請負変更契約の締結について〔金田公民館大規模改修工事（建築）〕",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "2億5,850万円→2億6,004万円、西山建設株式会社。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "議案第75号",
+          "title": "製造請負契約の締結について〔消防指令システム及び消防救急デジタル無線設備〕",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "契約金額15億7,850万円、NECネッツエスアイ株式会社神奈川支店。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "議案第76号",
+          "title": "物品購入契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：しらさぎ・無所属クラブ",
+          "summary": "『やさしいリトアニア－子どものための小百科－』購入3,306万5,340円、株式会社かまくら春秋社。姉妹都市カウナス関連、企業版ふるさと納税活用（6月補正）。",
+          "discussion": "リトアニア小百科購入の必要性・費用をめぐり反対。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "議案第77号",
+          "title": "物品購入契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数。反対：しらさぎ・無所属クラブ",
+          "summary": "『JAPONIJA MAŽOJI ENCIKLOPEDIJA』購入2,693万4,600円、株式会社かまくら春秋社。",
+          "discussion": "リトアニア小百科購入の必要性・費用をめぐり反対。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "議案第78号",
+          "title": "損害の賠償について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "市民病院で胃瘻造設入院患者が情報管理体制不十分により高血糖・令和6年7月10日一時心停止。示談賠償70万1,700円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-25",
+          "number": "議案第79号",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "道路終点変更に伴い2路線廃止。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-26",
+          "number": "議案第80号",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "開発行為帰属道路等15路線を新たに市道認定。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-27",
+          "number": "議案第81号",
+          "title": "利益の処分について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "令和7年度下水道事業決算利益処分。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-28",
+          "number": "議案第82号",
+          "title": "令和8年度平塚市一般会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "2億9,569万7千円増、累計1,075億1,072万7千円。道路施設改修1億3,870万6千円、総合公園、常備消防、中学校運営等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-29",
+          "number": "議案第83号",
+          "title": "令和8年度平塚市競輪事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "2,534万7千円増、累計434億8,334万7千円。新投票所等整備継続費16億8,673万円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-30",
+          "number": "議案第84号",
+          "title": "令和8年度平塚市水産物地方卸売市場事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "176万円増、累計2,896万円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-31",
+          "number": "議案第85号",
+          "title": "令和8年度平塚市介護保険事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "117万円増、累計247億2,887万6千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-32",
+          "number": "議案第86号",
+          "title": "令和8年度平塚市病院事業会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "資本的収入・支出各1,500万円増、累計212億1,700万円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-33",
+          "number": "議案第87号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "追加提出。任期満了の大野かおり氏の後任に阿部満佐子氏（二次転記）。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-34",
+          "number": "議案第88号",
+          "title": "公平委員会委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "追加提出。公平委員会委員選任同意。氏名は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-35",
+          "number": "議案第89号",
+          "title": "固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "追加提出。委員選任同意。氏名は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-36",
+          "number": "議案第90号",
+          "title": "功労者の表彰について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "追加提出。功労者表彰。対象者は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-37",
+          "number": "議案第91号",
+          "title": "名誉市民の称号贈呈について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致（ひらつか議会だより審議結果表の会派別賛否で反対なし。二次転記で確認）",
+          "summary": "名誉市民称号贈呈。対象者は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-38",
+          "number": "報告第9号",
+          "title": "継続費の精算報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "びわ青少年の家、休日・夜間救急医療空調、市営中原上宿住宅、教育会館、金田公民館設計、美術館設計、競輪場外投票所、下水道雨水桝等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-39",
+          "number": "報告第10号",
+          "title": "健全化判断比率について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "令和7年度決算に基づく健全化判断比率を監査委員意見付き報告。数値は本調査では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-40",
+          "number": "報告第11号",
+          "title": "公営企業の資金不足比率について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "令和7年度決算に基づく資金不足比率報告。数値は未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-41",
+          "number": "報告第12号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "summary": "市道樹木管理に係る損害賠償の専決報告。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-42",
+          "number": "請願第3号",
+          "title": "国に対し、ОTC類似薬の追加負担の実施を見送ることを求める意見書提出の請願",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "不採択。賛否内訳は公式一覧では未確認。",
+          "summary": "付託委員会等は議会だよりで確認（第3号・第4号-1環境厚生、第4号-2都市建設、第5号議会運営）。請願本文詳細は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-43",
+          "number": "請願第4号ー1",
+          "title": "「かなちゃんパス」への購入費助成および地域交通政策に対する請願",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "不採択。賛否内訳は公式一覧では未確認。",
+          "summary": "付託委員会等は議会だよりで確認（第3号・第4号-1環境厚生、第4号-2都市建設、第5号議会運営）。請願本文詳細は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-44",
+          "number": "請願第4号ー2",
+          "title": "「かなちゃんパス」への購入費助成および地域交通政策に対する請願",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "不採択。賛否内訳は公式一覧では未確認。",
+          "summary": "付託委員会等は議会だよりで確認（第3号・第4号-1環境厚生、第4号-2都市建設、第5号議会運営）。請願本文詳細は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        },
+        {
+          "id": "2026-09-regular3-45",
+          "number": "請願第5号",
+          "title": "委員会の動画をインターネット上で公開することを求める請願",
+          "result": "趣旨採択",
+          "detailStatus": "pending",
+          "vote": "趣旨採択。賛否内訳は公式一覧では未確認。",
+          "summary": "付託委員会等は議会だよりで確認（第3号・第4号-1環境厚生、第4号-2都市建設、第5号議会運営）。請願本文詳細は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "数田俊樹",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "平塚市美術館大規模改修工事／防災・減災対策の強化（公式通告題名を引用した二次一覧で確認）／平塚市民病院の経営（議会だより断片で確認）",
+          "answerSummary": "美術館来場者数のKPI設定を含め質的評価の仕組みをリニューアルに向け検討（教育委員会概要）。"
+        },
+        {
+          "member": "諸伏清児",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "可燃ごみの戸別収集（議会だより断片で確認）／自転車の交通違反・青切符制度とマナー啓発（同上）"
+        },
+        {
+          "member": "須藤量久",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "『未来の礎を築く教育のまち 平塚』（常任委員会視察から＝小中一貫教育・英語教育・ふるさと教育・食農教育）",
+          "answerSummary": "小中連携教育を推進し小中一貫校設置は選択肢の一つとして附属機関で議論。英語・ふるさと・食農教育の取組を説明（教育委員会概要）。"
+        },
+        {
+          "member": "五十嵐豊",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "物価高騰対策について（公式通告題名を引用した二次一覧で確認）"
+        },
+        {
+          "member": "上野仁志",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "頑張れ少年サッカー（少年サッカーに対する考えと位置づけ／市民団体との連携と活動支援／大神スポーツ広場の現状と課題）",
+          "answerSummary": "湘南ベルマーレと連携し普及・発展を図る。大神スポーツ広場は令和7年度46団体・延べ36,413人利用で維持管理を実施（教育委員会概要）。"
+        },
+        {
+          "member": "秋澤雅久",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "（質問項目は公式資料で確認できなかったため未掲載）"
+        },
+        {
+          "member": "府川正明",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "小学校に朝の居場所を／平塚市博物館の収蔵管理は",
+          "answerSummary": "朝の居場所を必要とする人数は把握しておらず要望も届いていないが社会全体の課題と認識しニーズ把握に取り組む。博物館収蔵庫はほぼ満杯で保管場所確保に努める（教育委員会概要）。"
+        },
+        {
+          "member": "山原栄一",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "中学校部活動の地域展開について",
+          "answerSummary": "休日は国の改革実行期間を目途に段階的に進める必要があるが、指導者・受け皿・場所の課題があり慎重に進める（教育委員会概要）。"
+        },
+        {
+          "member": "臼井照人",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "（質問項目は公式資料で確認できなかったため未掲載）"
+        },
+        {
+          "member": "江口ともこ",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "総括質問",
+          "topic": "（質問項目は公式資料で確認できなかったため未掲載）"
+        },
+        {
+          "member": "はた文昭",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "総括質問",
+          "topic": "自然災害への備えと対応／小・中学校の適正規模・適正配置の検討について／平塚市の不登校の現状と対策について／平塚市の物価高騰対策及び生活支援策を問う（公式通告題名を引用した二次一覧で確認）",
+          "answerSummary": "体育館トイレは全校設置・男女比概ね6対4、エアコンは中学校令和9年4月・小学校令和10年4月供用開始を目指す。不登校は小中とも増加傾向でチーム学校等で支援（教育委員会概要）。"
+        },
+        {
+          "member": "髙山和義",
+          "faction": "日本共産党平塚市議会議員団",
+          "kind": "総括質問",
+          "topic": "（質問項目は公式資料で確認できなかったため未掲載）"
+        },
+        {
+          "member": "佐藤由美子",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "市内小中学校のトイレの環境整備について／中央公民館の休館後の対応について／コミュニティバスの拡大について（公式通告題名を引用した二次一覧で確認）",
+          "answerSummary": "トイレ洋式化完了25校、令和8年度末約83％見込み。中央公民館利用団体の活動状況はアンケート等で把握予定（教育委員会概要）。"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年12月定例会",
+      "type": "定例会",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-23",
+      "status": "ongoing",
+      "overview": "給与条例・人件費補正は先議可決、市立幼稚園廃止関係条例、美術館改修21億2,938万円、指定管理2件、競輪補正56億円等。議案30（92-121）・報告1。最終日12月23日採決予定。",
+      "notes": "2026-12-15時点。議案100-119・121未議決。人権擁護委員推薦は追加予定と発表されたが12月14日更新一覧に未掲載。請願・会議案は公式一覧に未掲載（請願締切12月9日）で要再確認。陳情は公式議決状況に一覧なし。 質問は代表質問・総括質問あわせて14人。総括質問は2026-12-09〜12-14実施。議会だより未発行・会議録未公表のため答弁要旨は未収録で通告項目のみ。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-1",
+          "number": "議案第92号",
+          "title": "平塚市一般職員の給与に関する条例等の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "国家公務員に準じ給料表改定、期末・勤勉手当支給率見直し（特別職・議員期末手当含む）、パートタイム会計年度任用職員月額報酬上限見直し。11月30日先議で可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-2",
+          "number": "議案第93号",
+          "title": "令和8年度平塚市一般会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "人件費措置。7億5,714万5千円増、累計1,082億6,787万2千円。先議可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-3",
+          "number": "議案第94号",
+          "title": "令和8年度平塚市競輪事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "人件費。421万6千円増。先議可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-4",
+          "number": "議案第95号",
+          "title": "令和8年度平塚市国民健康保険事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "人件費。352万7千円増。先議可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-5",
+          "number": "議案第96号",
+          "title": "令和8年度平塚市水産物地方卸売市場事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "人件費。35万6千円増。先議可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-6",
+          "number": "議案第97号",
+          "title": "令和8年度平塚市介護保険事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "人件費。348万円増。先議可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-7",
+          "number": "議案第98号",
+          "title": "令和8年度平塚市後期高齢者医療事業特別会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "人件費。435万円増。先議可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-8",
+          "number": "議案第99号",
+          "title": "令和8年度平塚市下水道事業会計補正予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "人件費。1,081万6千円増。先議可決。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-9",
+          "number": "議案第100号",
+          "title": "平塚市子ども・子育て会議条例の一部を改正する条例",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "子ども・子育て会議と青少年問題協議会統合・委員見直し。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-10",
+          "number": "議案第101号",
+          "title": "平塚市小学校就学前子どもの教育及び保育に関する条例の一部を改正する条例",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "市立幼稚園廃止に伴う整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-11",
+          "number": "議案第102号",
+          "title": "紅谷町まちかど広場の設置及び管理等に関する条例の一部を改正する条例",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "使用料額見直し。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-12",
+          "number": "議案第103号",
+          "title": "平塚市まちづくり条例の一部を改正する条例",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "まちづくり条例見直しに伴う整備。詳細は提出案件概要の範囲。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-13",
+          "number": "議案第104号",
+          "title": "平塚市立幼稚園の廃止に伴う関係条例の整備に関する条例",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "市立幼稚園廃止に伴う関係条例整備。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-14",
+          "number": "議案第105号",
+          "title": "平塚市火災予防条例の一部を改正する条例",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "火を使用する器具等の取扱い基準見直し。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-15",
+          "number": "議案第106号",
+          "title": "工事請負契約の締結について〔平塚市美術館改修工事（建築）〕",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "契約金額21億2,938万円、戸田・増田特定建設工事共同企業体。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-16",
+          "number": "議案第107号",
+          "title": "工事請負変更契約の締結について〔（仮称）土沢認定こども園新築工事（建築）〕",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "賃金・物価変動により5億9,730万円→6億7,735万2,500円、成瀬産業株式会社。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-17",
+          "number": "議案第108号",
+          "title": "工事請負変更契約の締結について〔平塚市中央図書館改修工事〕",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "22億円→23億2,430万円、匠建設・相和技術研究所共同企業体。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-18",
+          "number": "議案第109号",
+          "title": "製造請負契約の締結について〔防犯街路灯〕",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "契約金額6億7,330万3,620円、岩崎電気株式会社・株式会社丸井電設。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-19",
+          "number": "議案第110号",
+          "title": "物品購入契約の締結について",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "自動胸骨圧迫器購入3,549万5,031円、株式会社いわしや西方医科器械。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-20",
+          "number": "議案第111号",
+          "title": "和解契約の締結について",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "学校給食費支払請求の和解契約。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-21",
+          "number": "議案第112号",
+          "title": "指定管理者の指定について〔平塚市余熱利用施設〕",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "ひらつか健康福祉パートナーズ、令和9年4月1日〜令和14年3月31日。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-22",
+          "number": "議案第113号",
+          "title": "指定管理者の指定について〔平塚市北図書館、平塚市西図書館及び平塚市南図書館〕",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "株式会社ヴィアックス、令和9年4月1日〜令和14年3月31日。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-23",
+          "number": "議案第114号",
+          "title": "住居表示に関する法律第3条第1項の規定による本市における市街地の区域及び当該区域における住居表示の方法について",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "旭地区の一部を住居表示市街地区域とし街区方式とする。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-24",
+          "number": "議案第115号",
+          "title": "令和8年度平塚市一般会計補正予算",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "2億6,643万2千円増、累計1,085億3,430万4千円。児童手当1億6,680万2千円、中央・地区公民館、病院負担金等。債務負担行為に指定管理委託料等。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-25",
+          "number": "議案第116号",
+          "title": "令和8年度平塚市競輪事業特別会計補正予算",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "56億円増、累計490億8,756万3千円。競輪事業収入・事業費増。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-26",
+          "number": "議案第117号",
+          "title": "令和8年度平塚市水産物地方卸売市場事業特別会計補正予算",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "613万円増、累計3,544万6千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-27",
+          "number": "議案第118号",
+          "title": "令和8年度平塚市介護保険事業特別会計補正予算",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "66万8千円増、累計247億3,302万4千円。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-28",
+          "number": "議案第119号",
+          "title": "令和8年度平塚市病院事業会計補正予算",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "収益的収入・支出各2億6,000万円増、累計214億7,700万円。11月30日提出追加議案。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-29",
+          "number": "議案第120号",
+          "title": "監査委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "先議分。賛否内訳は議会だより未発行のため未確認。",
+          "summary": "11月30日提出追加議案、同意済み。氏名は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-30",
+          "number": "議案第121号",
+          "title": "物品購入契約の締結について",
+          "result": "未議決（開催中）",
+          "detailStatus": "pending",
+          "vote": "未議決のため賛否なし。",
+          "summary": "12月14日提出追加議案。物品内容・金額は公式一覧では未確認。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        },
+        {
+          "id": "2026-12-regular4-31",
+          "number": "報告第13号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "報告案件。",
+          "summary": "庁用自動車交通事故損害賠償の専決報告。",
+          "sourceUrl": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "坂間正昭",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "令和8年度平塚市一般会計補正予算から（12月補正予算について）／令和9年度予算編成方針から（骨格予算の考え方／改選後の補正予算と今後の市政運営）／まちづくりの進め方について（神奈川大学湘南ひらつかキャンパス跡地の活性化／地区まちづくり計画／まちづくり条例改正案）／教育DXについて／地域コミュニティの創出に向けて（地域づくり／公共施設の活用）／諸課題（サイバーセキュリティ対策／公共施設の維持管理／樹木の倒木対策）"
+        },
+        {
+          "member": "出村光",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "安心・安全なまちづくり（相模川・金目川水系の水害防止／河内川・鈴川・南原地区／高齢者避難／アンダーパス冠水時の通行止め・情報提供／住宅耐震化／急傾斜地対策）／平塚駅周辺地区将来構想（現況／短期・中期・長期構想／市民への周知と若者の参加）／教育環境の充実（教員の働き方改革／不登校・いじめ問題）／諸課題（待機児童及び保留児童／相模小学校跡地／小・中学校トイレ洋式化・みんなのトイレ／市内公園の遊具・トイレ）"
+        },
+        {
+          "member": "石田美雪",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "令和9年度予算編成方針より／平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画（素案）から基本目標『誰もが互いに支え合う地域社会』について／『医療的ケア児支援法』改正に伴う『18歳の壁』解消で切れ目のない支援を／周産期グリーフケアの支援体制の充実と理解促進について／放課後等子どもの居場所拡充について"
+        },
+        {
+          "member": "元島しん",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "総括質問",
+          "topic": "中心市街地の駐輪環境とにぎわい（紅谷パールロード暫定駐輪スペースの閉鎖／利用者・商店への影響）／本市における生成AIの活用と課題（市ホームページAIチャット／市職員の利用と情報の安全管理／子どもの安全と情報モラル教育）／ひらつかシーテラスの運営と今後／市職員の働きやすさの向上と見える化／追分交差点地下道など地下道の環境改善と活用／選挙事務と投票環境の向上（ミス防止／電子投票など新しい投票方法）"
+        },
+        {
+          "member": "野崎審也",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "人口減少社会に対応する人口総合戦略（異次元の少子化対策／子育て環境の整備／園児の声は騒音か／市内郵便局との基盤的サービス提供業務）／100年ライフに向け、元気な高齢者はさらに元気に／命と暮らしを守る安心・安全なまちづくり（国難級の地震への備え／津波災害警戒区域／ポンプ場の耐水化／金目川水系の浸水対策）／平塚海岸の魅力再発見（ひらつかシーテラス開園1周年／健康ウオーキングの推進）／健康経営の推進"
+        },
+        {
+          "member": "久保田聡",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "バラのまちひらつかの更なる推進に向けて／空家等対策の現状と今後について／諸課題（紅谷パールロード商店街の暫定駐輪スペース閉鎖について）"
+        },
+        {
+          "member": "秋澤雅久",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "基金運用の収益性向上について／高度・専門医療の充実と患者に寄り添う平塚市民病院の役割について"
+        },
+        {
+          "member": "渡部りょう",
+          "faction": "しらさぎ・無所属クラブ",
+          "kind": "総括質問",
+          "topic": "廃棄物の適正処理について／平塚駅南口広場の在り方について／木造住宅の耐震化促進について／平塚市美術館の改修と休館中の運営について／不登校児童生徒への支援について"
+        },
+        {
+          "member": "片倉章博",
+          "faction": "清風クラブ",
+          "kind": "総括質問",
+          "topic": "『夢ある未来』平塚を創る！（平塚駅周辺地区将来構想みんなのリビングロードマップ／紅谷町5番街区東地区／エリアマネジメント／大門市／紅谷パールロード）／平塚駅周辺の公共施設（ひらつか駅の図書室／駅のギャラリーホール）／博物館の耐震補強等大規模改修について／平塚市下水道事業経営戦略／諸課題（物価高騰対策＝保育園・小中学校の給食費／指定管理・委託事業、神奈川県立平塚農商高等学校指定避難所）"
+        },
+        {
+          "member": "府川正明",
+          "faction": "湘南フォーラム絆",
+          "kind": "総括質問",
+          "topic": "津波災害警戒区域指定について／平塚市水産物地方卸売市場と周辺整備について／街路及び公園の樹木管理について／子ども食堂の現状は"
+        },
+        {
+          "member": "岡崎通子",
+          "faction": "公明ひらつか",
+          "kind": "総括質問",
+          "topic": "生涯にわたる健康支援の充実について（不登校児童生徒等の学校健康診断／HPVワクチン接種の推進／成人の予防接種の充実）"
+        },
+        {
+          "member": "松本敏子",
+          "faction": "日本共産党平塚市議会議員団",
+          "kind": "総括質問",
+          "topic": "ひらつか障がい者福祉プランの中間見直しについて（施設から地域生活へ／令和6年度から3年間の結果と今後の課題）／中央公民館の果たす役割について（落合市長1期目の公約から）／いじめ、不登校、引きこもり対策（学校の対応／悩む親への手厚い支援）"
+        },
+        {
+          "member": "小泉春雄",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "鉄道輸送力の強化でまちづくり（本市の考えは）／『小1の壁』突破／子どもを守ろう（こども性暴力防止法について）／課題（城島分庁舎前の歩道拡幅）"
+        },
+        {
+          "member": "佐藤由美子",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "市内小中学校のいじめ対策強化について／公共施設の今後の展望について（博物館／美術館／休館した中央公民館）"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+      ]
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年3月定例会（開催予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "開催予定としてのみ触れ、資料は掲載していません。",
+      "notes": "日程・案件は公式発表後に掲載します。",
+      "bills": [],
+      "questions": []
+    }
+  ],
+  "members": [
+    {
+      "name": "佐藤貴子",
+      "faction": "清風クラブ",
+      "role": "議長"
+    },
+    {
+      "name": "数田俊樹",
+      "faction": "清風クラブ"
+    },
+    {
+      "name": "野崎審也",
+      "faction": "清風クラブ"
+    },
+    {
+      "name": "諸伏清児",
+      "faction": "清風クラブ"
+    },
+    {
+      "name": "渡部りょう",
+      "faction": "しらさぎ・無所属クラブ"
+    },
+    {
+      "name": "元島しん",
+      "faction": "しらさぎ・無所属クラブ"
+    },
+    {
+      "name": "松本敏子",
+      "faction": "日本共産党平塚市議会議員団"
+    },
+    {
+      "name": "髙山和義",
+      "faction": "日本共産党平塚市議会議員団"
+    },
+    {
+      "name": "小泉春雄",
+      "faction": "無所属"
+    },
+    {
+      "name": "佐藤由美子",
+      "faction": "無所属"
+    },
+    {
+      "name": "五十嵐豊",
+      "faction": "公明ひらつか"
+    },
+    {
+      "name": "石田美雪",
+      "faction": "公明ひらつか"
+    },
+    {
+      "name": "岡崎通子",
+      "faction": "公明ひらつか"
+    },
+    {
+      "name": "坂間正昭",
+      "faction": "清風クラブ"
+    },
+    {
+      "name": "須藤量久",
+      "faction": "清風クラブ"
+    },
+    {
+      "name": "黒部栄三",
+      "faction": "清風クラブ"
+    },
+    {
+      "name": "片倉章博",
+      "faction": "清風クラブ"
+    },
+    {
+      "name": "はた文昭",
+      "faction": "しらさぎ・無所属クラブ"
+    },
+    {
+      "name": "江口ともこ",
+      "faction": "しらさぎ・無所属クラブ"
+    },
+    {
+      "name": "久保田聡",
+      "faction": "湘南フォーラム絆",
+      "role": "副議長"
+    },
+    {
+      "name": "山原栄一",
+      "faction": "湘南フォーラム絆"
+    },
+    {
+      "name": "出村光",
+      "faction": "湘南フォーラム絆"
+    },
+    {
+      "name": "臼井照人",
+      "faction": "湘南フォーラム絆"
+    },
+    {
+      "name": "府川正明",
+      "faction": "湘南フォーラム絆"
+    },
+    {
+      "name": "秋澤雅久",
+      "faction": "公明ひらつか"
+    },
+    {
+      "name": "上野仁志",
+      "faction": "公明ひらつか"
+    }
+  ],
+  "memberNote": "定数26人・現員26人（欠員なし、第23期：令和5年5月1日〜令和9年4月30日）。議長・佐藤貴子（清風クラブ）、副議長・久保田聡（湘南フォーラム絆）で、いずれも令和7年5月15日の臨時会で選出され任期2年です。会派構成は清風クラブ8人、公明ひらつか5人、湘南フォーラム絆5人、しらさぎ・無所属クラブ4人、日本共産党平塚市議会議員団2人、無所属2人です。",
+  "sources": [
+    {
+      "label": "平塚市議会 公式サイト",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/"
+    },
+    {
+      "label": "令和8年の議決状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html"
+    },
+    {
+      "label": "議案名と議案概要・議決結果（12月定例会）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02221.html"
+    },
+    {
+      "label": "ひらつか議会だより",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02220.html"
+    },
+    {
+      "label": "議員一覧",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02299.html"
+    },
+    {
+      "label": "質問の発言通告（12月定例会）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02313.html"
+    }
+  ]
+}
